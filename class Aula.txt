@@ -1,0 +1,16 @@
+class Aula {
+
+   public static void main (String [] args ){
+
+
+	int dia = 23;
+        int faltou = 18;
+        String hoje = (dia > faltou ) ? "não faltou a aula" : "faltou a aula");
+        System.out.println(hoje);
+        	
+
+}
+
+
+
+}
